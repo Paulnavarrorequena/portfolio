@@ -1,0 +1,196 @@
+/* main global */
+body {
+  font-family: 'Smooch Sans', sans-serif;
+  font-size: 20px; 
+  margin: 0;
+  padding: 0;
+  color: #000000; 
+}
+main {
+  max-width: 960px;
+  margin: 0 auto;     /* Centre le main au milieu de la page */
+  padding: 24px;
+}
+
+/* header - le menu */
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  padding: 16px 24px;
+}
+
+header ul {
+  display: flex;
+  gap: 200px; /* espace les boutons du menu */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+}
+
+
+header a:hover {
+  color: #000ecc;
+}
+
+
+
+
+
+
+
+
+/* faire des nuages */
+
+header a {
+  position: relative;
+  display: inline-flex;      /* Centre le texte horizontalement et verticalement */
+  justify-content: center;
+  align-items: center;
+  width: 110px;              /* Largeur fixe identique pour les 3 */
+  height: 36px;              /* Hauteur fixe identique pour les 3 */
+  background-color: #acacac;
+  color: #222;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 18px;          /* Laisse de la place pour les bosses au-dessus */
+  z-index: 1;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+
+/* Petit effet doux au survol */
+header a:hover {
+  background-color: #c2c8d1;
+  transform: translateY(-3px); /* Le nuage flotte légèrement vers le haut */
+}
+
+
+
+
+/* acceuil  */
+.presentation {
+  display: flex;
+  align-items: center; 
+  gap: 24px;         
+  margin-bottom: 32px;
+}
+
+.presentation img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;   
+  border-radius: 50%;  
+  flex-shrink: 0;      
+}
+
+/* mes infos  */
+.langages {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #0127ff;
+  border-radius: 8px;
+  background-color: #a8ebff;
+  
+}
+
+.outils {
+  flex: 1 1 280px;        
+  display: flex;        
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #0127ff;
+  border-radius: 8px;
+  background-color: #a8ebff;
+}
+
+
+.langages {  /* supp les points moches */
+  list-style: none;
+  padding: 0;
+}
+
+
+.langages li::before {
+  content: "⭐ ";       /* etoile + espace */
+  font-size: 0.8em;    /* taille etwal */
+}
+
+.outils {   /* supp les points moches */
+  list-style: none;
+  padding: 0;
+}
+
+
+.outils li::before {
+  content: "⭐ ";       /* etoie + espace */
+  font-size: 0.8em;    /* taille etoile */
+}
+
+
+
+
+
+/* formulaire conatact*/
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+/*bouton pour envoyer */
+form button {
+  align-self: flex-end; 
+  padding: 10px 20px;
+  background-color: #000000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* transparence du bouton */
+form button:hover {
+  background-color: #555;
+}
+
+/* photo */
+.photo-moi {
+  width: 120px;       
+  height: 120px;       
+  object-fit: cover;  
+  object-position: top;
+  border-radius: 50%;
+  flex-shrink: 0; 
+}       
+
+/* le footer */
+footer {
+  position: fixed;   /* il bouge pas */
+  bottom: 0;        
+  right: 0;         
+  background-color: white; /* toujours mettre un backgroud au cas ou */
+  padding: 10px 20px;
+  text-align: right;
+  z-index: 1000;     /* pas de chevauchement possible, il est en tout dernier (ne touche pas)  */
+}
