@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets - Paul NAVARRO REQUENA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1> <strong> Mes projets </strong></h1>
+
+        <nav class="navbar md:navbar-expand">
+            <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="menu">
+                <div class="drawer-body">
+                    <ul class="nav navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </dialog>
+        </nav>
+
+        <img src="assets/photo-moi.jpg" alt="Ma photo" class="photo-moi" width="200">
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="md:col-6">
+                        <div class="morpion h-100">
+                            <div class="card-body">
+                                <h2 class="card-title">Morpion Kalashnikov</h2>
+                                <p class="card-text">Un jeu de morpion avec deux modes (à deux joueurs ou contre l'ordinateur), trois niveaux d'IA et des grilles de 3×3 à 5×5. Le moteur du jeu est écrit en C et fonctionne dans le navigateur grâce à WebAssembly.</p>
+                                <p class="card-text"><strong>Technologies :</strong> C, WebAssembly, JavaScript, HTML, CSS</p>
+                                <a href="https://github.com/Paulnavarrorequena/morpion-kalashnikov" class="btn-solid theme-primary" target="_blank" rel="noopener">Voir le dépôt GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>© 2026 Paul NAVARRO REQUENA</p></footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

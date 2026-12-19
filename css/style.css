@@ -269,3 +269,26 @@ body {
   content: "⭐ ";
   font-size: 0.8em;
 }
+
+.morpion {
+  border: 1px solid #0127ff;
+  border-radius: 8px;
+  background-color: #a8ebff;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  header ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+header nav {
+  margin-left: auto;   /* pousse le menu vers la droite */
+  margin-right: 40px;  /* petit espace avant la photo */
+}
