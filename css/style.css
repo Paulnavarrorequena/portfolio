@@ -1,4 +1,14 @@
-/* main global */
+:root {
+  --fond: #ffffff;
+  --texte: #000000;
+  --bleuCiel: #a8ebff;
+  --bleuTurquoise: #0ab5d3;
+  --bleuRoyal: #0127ff;
+  --aqua: #ff9901;
+}
+
+
+
 body {
   font-family: 'Smooch Sans', sans-serif;
   font-size: 20px; 
@@ -8,13 +18,13 @@ body {
 }
 main {
   max-width: 960px;
-  margin: 0 auto;     /* Centre le main au milieu de la page */
+  margin: 0 auto;     
   padding: 24px;
 }
 
-/* header - le menu */
+
 header {
-  background-color: #a8ebff;
+  background-color: var(--bleuCiel);
   display: flex;
   min-height: 120px;
   justify-content: space-between;
@@ -44,44 +54,44 @@ header a {
 header a:hover {
   color: #ffffff;
 }
-/* barres decoratives du header */
+
 header {
     position: relative;
 }
 
 
 
-/* faire des nuages */
+
 
 header a {
   position: relative;
-  display: inline-flex;      /* Centre le texte horizontalement et verticalement */
+  display: inline-flex;      
   justify-content: center;
   align-items: center;
-  width: 110px;              /* Largeur fixe identique pour les 3 */
-  height: 36px;              /* Hauteur fixe identique pour les 3 */
+  width: 110px;              
+  height: 36px;              
   background-color: #0ab5d3;
   color: #222;
   border-radius: 50px;
   text-decoration: none;
   font-weight: bold;
-  margin-top: 18px;          /* Laisse de la place pour les bosses au-dessus */
+  margin-top: 18px;          
   z-index: 1;
   transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 
 
-/* Petit effet doux au survol */
+
 header a:hover {
-  background-color: #ff9901;
+  background-color: #FF007F;
   transform: translateY(-5px); 
 }
 
 
 
 
-/* acceuil  */
+
 .presentation {
   display: flex;
   align-items: center; 
@@ -103,10 +113,10 @@ header a:hover {
   flex-direction: column;
 }
 
-/* cases Langages, Outils */
+
 .langages,
 .outils {
-  flex: 1;                    /* la case remplit toute la colonne */
+  flex: 1;                    
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -119,41 +129,41 @@ header a:hover {
   background-color: #a8ebff;
 }
 
-.langages {  /* supp les points moches */
+.langages {  
   list-style: none;
   padding: 0;
 }
 
 
 .langages li::before {
-  content: "⭐ ";       /* etoile + espace */
-  font-size: 0.8em;    /* taille etwal */
+  content: "⭐ ";       
+  font-size: 0.8em;    
 }
 
-.outils {   /* supp les points moches */
+.outils {   
   list-style: none;
   padding: 0;
 }
 
 
 .outils li::before {
-  content: "⭐ ";       /* etoie + espace */
-  font-size: 0.8em;    /* taille etoile */
+  content: "⭐ ";       
+  font-size: 0.8em;   
 }
 
-.experiences {  /* supp les points moches */
+.experiences {  
   list-style: none;
   padding: 0;
 }
 
 .experiences li::before {
-  content: "⭐ ";       /* etoile + espace */
-  font-size: 0.8em;    /* taille etwal */
+  content: "⭐ ";       
+  font-size: 0.8em;    
 }
 
 
 
-/* formulaire conatact*/
+
 form {
   display: flex;
   flex-direction: column;
@@ -170,7 +180,7 @@ form textarea {
   font-family: inherit;
 }
 
-/*bouton pour envoyer */
+
 form button {
   align-self: flex-end; 
   padding: 10px 20px;
@@ -181,12 +191,12 @@ form button {
   cursor: pointer;
 }
 
-/* transparence du bouton */
+
 form button:hover {
   background-color: #555;
 }
 
-/* photo */
+
 .photo-moi {
   width: 120px;       
   height: 120px;       
@@ -196,16 +206,16 @@ form button:hover {
   flex-shrink: 0; 
 }       
 
-/* le footer */
+
 footer {
-  position: fixed;   /* il bouge pas */
+  position: fixed;   
   bottom: 0;        
   right: 0;    
   left: 0;     
-  background-color: transparent; /* toujours mettre un backgroud au cas ou */
+  background-color: transparent; 
   padding: 10px 20px;
   text-align: right;
-  z-index: 1000;     /* pas de chevauchement possible, il est en tout dernier (ne touche pas)  */
+  z-index: 1000;     
 }
 
 .contenu {
@@ -222,7 +232,7 @@ footer {
 }
 
 
-/* fond */
+
 body {
     min-height: 200vh;
     background-image: url("../assets/fond.jpg");
@@ -289,6 +299,17 @@ body {
 }
 
 header nav {
-  margin-left: auto;   /* pousse le menu vers la droite */
-  margin-right: 40px;  /* petit espace avant la photo */
+  margin-left: auto;   
+  margin-right: 40px;  
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  header nav {
+    margin-left: 0;
+  }
 }
