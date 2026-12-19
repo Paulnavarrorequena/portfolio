@@ -16,10 +16,9 @@ main {
 header {
   background-color: #a8ebff;
   display: flex;
-  width: 100%;
   min-height: 120px;
-  justify-content: space-between; 
-  align-items: center;           
+  justify-content: space-between;
+  align-items: center;
   padding: 10px 30px;
 }
 
@@ -27,7 +26,7 @@ header ul {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 200px;
+    gap: 40px;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -45,7 +44,6 @@ header a {
 header a:hover {
   color: #ffffff;
 }
-
 /* barres decoratives du header */
 header {
     position: relative;
@@ -100,29 +98,26 @@ header a:hover {
 }
 
 /* mes infos  */
-.langages {
-  flex: 1 1 280px;
+.contenu > section {
   display: flex;
   flex-direction: column;
-  padding: 20px;
-  border: 1px solid #0127ff;
-  border-radius: 8px;
-  background-color: #a8ebff;
-  height: 150px;
-  
 }
 
+/* cases Langages, Outils */
+.langages,
 .outils {
-  flex: 1 1 280px;        
-  display: flex;        
+  flex: 1;                    /* la case remplit toute la colonne */
+  display: flex;
   flex-direction: column;
-  padding: 20px;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 20px 24px;
+  list-style: none;
+  font-size: 1.2em;
   border: 1px solid #0127ff;
   border-radius: 8px;
   background-color: #a8ebff;
-  height: 150px;
 }
-
 
 .langages {  /* supp les points moches */
   list-style: none;
@@ -146,7 +141,15 @@ header a:hover {
   font-size: 0.8em;    /* taille etoile */
 }
 
+.experiences {  /* supp les points moches */
+  list-style: none;
+  padding: 0;
+}
 
+.experiences li::before {
+  content: "⭐ ";       /* etoile + espace */
+  font-size: 0.8em;    /* taille etwal */
+}
 
 
 
@@ -227,4 +230,42 @@ body {
     background-position: top left;
     background-repeat: repeat;
     background-attachment: fixed;
+}
+
+.experiences {
+  padding: 30px 40px;
+  min-height: 150px;
+  margin-bottom: 60px;
+  border: 1px solid #0127ff;
+  border-radius: 8px;
+  background-color: #a8ebff;
+}
+
+.experiences ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.4em;
+}
+
+.liens-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 8px 0 0;
+  padding: 20px 24px;
+  list-style: none;
+  font-size: 1.2em;
+  border: 1px solid #0127ff;
+  border-radius: 8px;
+  background-color: #a8ebff;
+}
+
+.liens-contact li::before {
+  content: "⭐ ";
+  font-size: 0.8em;
 }
